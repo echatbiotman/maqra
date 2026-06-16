@@ -1,0 +1,35 @@
+export const theme = {
+  colors: {
+    primary: '#4734c3',
+    onPrimary: '#ffffff',
+    primaryContainer: '#6050dc',
+    onPrimaryContainer: '#e7e2ff',
+    secondary: '#9f402d',
+    onSecondary: '#ffffff',
+    secondaryContainer: '#fd876f',
+    tertiary: '#005a40',
+    tertiaryContainer: '#007554',
+    background: '#fbfbe2',
+    surface: '#fbfbe2',
+    onSurface: '#1b1d0e',
+    onSurfaceVariant: '#474554',
+    surfaceContainerLowest: '#ffffff',
+    surfaceContainerLow: '#f5f5dc',
+    surfaceContainerHigh: '#eaead1',
+    outlineVariant: '#c8c4d7',
+  },
+  spacing: {
+    xs: 4,
+    sm: 12,
+    base: 8,
+    md: 24,
+    lg: 40,
+    xl: 64,
+  },
+  borderRadius: {
+    DEFAULT: 4,
+    lg: 8,
+    xl: 12,
+    full: 9999,
+  }
+};
